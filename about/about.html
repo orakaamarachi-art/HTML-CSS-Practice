@@ -4,6 +4,102 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Visit United kingdon</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: beige;
+        margin: 0;
+        padding: 0;
+      }
+
+      h1, h2 {
+        text-align: center;
+        color: rgb(206, 47, 47);
+      }
+
+      section {
+        background-color: beige;
+        margin: 20px;
+        padding: 20px;
+      }
+
+      img {
+        width: 300px;
+        height: 300px;
+        object-fit: cover;
+        display: block;
+        margin: 10px auto;
+      }
+
+      .attraction {
+        text-align: center;
+      }
+
+
+      table {
+        width: 800px;
+        border: 1px solid black;
+        margin: auto;
+        border-collapse: collapse;
+        text-align: center;
+      }
+
+      th {
+        border: 1px solid black;
+        padding: 10px;
+        background-color: rgb(206, 47, 47);
+        color: beige;
+      }
+
+      td {
+        border: 1px solid black;
+        padding: 10px;
+      }
+
+      form {
+        width: 800px;
+        margin: auto;
+      }
+
+
+      input, select, textarea {
+        width: 800px;
+        padding: 10px;
+        margin: 8px ;
+        border-radius: 12px;
+      }
+
+      input:hover {
+        font-size: larger;
+        border: 1px solid rgb(206, 47, 47);
+      }
+
+
+      input[type="checkbox"], input[type="radio"] {
+        width: auto;
+      }
+
+      button {
+        background-color: beige;
+        color: rgb(206, 47, 47);
+        padding: 12px;
+        cursor: pointer;
+        border-radius: 12px;
+      }
+
+      button:hover {
+        background-color: rgb(211, 106, 106);
+      }
+
+      footer {
+        background-color: rgb(211, 106, 106);
+        color: beige;
+        text-align: center;
+        padding: 15px;
+      }
+
+    </style>
   </head>
   <body>
     <h1>United Kingdom</h1>
@@ -101,22 +197,114 @@
           fish served with crispy chips (fries), and it is commonly enjoyed
           across the UK.
         </p>
-        <img src="" alt="" />
+        <img src="fish and chips.jpeg" width="400" height="450" />
 
         <li>Full English Breakfast</li>
         <p>
           A traditional British breakfast made with eggs, sausages, bacon, baked
           beans, toast, mushrooms, and tomatoes.
         </p>
-        <img src="" alt="" />
+        <img src="breakfast.jpeg" width="400" />
 
         <li>Chicken Tikka Masala</li>
         <p>
           A popular British dish influenced by Indian cuisine. It is made with
           grilled chicken cooked in a creamy, spicy tomato-based sauce.
         </p>
-        <img src="" alt="">
+        <img src="chicken tikka.jpeg" width="400" height="450" />
       </ol>
     </section>
+
+    <section>
+      <h2>Travel Information</h2>
+
+      <table style="border: 1px solid black">
+        <tr>
+          <th>Information</th>
+          <th>Details</th>
+        </tr>
+
+        <tr>
+          <td>Capital city</td>
+          <td>London</td>
+        </tr>
+
+        <tr>
+          <td>Currency</td>
+          <td>Pound Sterling</td>
+        </tr>
+
+        <tr>
+          <td>Official Language</td>
+          <td>English</td>
+        </tr>
+
+        <tr>
+          <td>Continent</td>
+          <td>Europe</td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <form>
+        <h2>Tourist Enquiry Form</h2>
+
+        <label for="Name">Full Name:</label>
+        <input
+          type="text"
+          placeholder="Your full name"
+          id="name"
+          required
+          minlength="3"
+        /><br /><br />
+
+        <label for="email">Email:</label>
+        <input
+          type="email"
+          placeholder="Your email"
+          id="name"
+          required
+        /><br /><br />
+
+        <label for="phone number">Phone Number:</label>
+        <input type="tel" placeholder="Your number" required /><br /><br />
+
+        <label for="country of residence">Country of Residence:</label>
+        <input type="text" placeholder="Country of Residence" /><br /><br />
+
+        <label for="preferred travel date">Preferred Travel Date:</label>
+        <input type="date" placeholder="DOB" /><br /><br />
+
+        <label for="Number of Travellers">Number of Travellers:</label>
+        <input type="number" placeholder="Number of Travellers" /><br /><br />
+
+        <label for="gender">Gender:</label>
+        <input type="radio" name="gender" />Male
+        <input type="radio" name="gender" />Female <br /><br />
+
+        <p>Place of Interest:</p>
+        <input type="checkbox" /> Tower bridge <br>
+        <input type="checkbox" /> London Eye <br>
+        <input type="checkbox" /> Buckingham Palace <br />
+        <input type="checkbox" /> The National Gallery <br>
+        <input type="checkbox" /> Big Ben <br><br>
+
+        <label>Additional Comments:</label>
+        <textarea row="5"></textarea> <br><br>
+
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>
+        Created by: Favour Oraka <br>
+        Class: Software Engineering 200 level <br>
+        2026 United Kingdom Tourism Website
+      </p>
+    </footer>
+
+
   </body>
 </html>

@@ -1,5 +1,5 @@
 body {
-    background-color: red;
+    background-color: rgb(214, 169, 169);
 }
 
 li {
@@ -28,4 +28,55 @@ h6 {
     background-color: yellow;
     color: red;
     font-size: 4rem;
+}
+
+tr:nth-of-type(even) {
+    background-color: green;
+}
+
+tr:nth-child(odd) {
+    background-color: yellow;
+}
+
+.boxes > div {
+    height: 100px;
+    width: 100px;
+}
+
+.boxes > div:nth-child(1) {
+    background-color: blue;
+    /* margin-top: 48px;
+    margin-right: 48px;
+    margin-bottom: 48px; */
+
+    /* margin: 48px 80px 48px 80px;
+    margin: 48px 80px;
+    margin: 80px;
+    padding: 30px 50px 30px 50px;
+    border: 10px solid greenyellow;
+    border-top-left-radius: 100px; */
+    /* border-radius: 50% 10% 50% 10%;
+    when you want to do everythinng
+    (first one is top left 2nd is top right 3rd is bottom right and 4th is bottom left) */
+}
+
+.boxes > div:nth-child(2) {
+    background-color: aqua;
+    
+}
+
+.boxes {
+    display: flex;
+    /*justify-content: space-evenly */
+    /* justify-content: end;
+    justify-content: center;
+    justify-content: start; */
+    background-color: pink;
+    height: 50vh;
+    align-items: center;
+}
+
+.boxes > div {
+    margin-right: 20px;
+
 }
